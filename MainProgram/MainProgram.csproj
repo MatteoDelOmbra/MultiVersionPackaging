@@ -4,17 +4,12 @@
         <TargetFramework>net8.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <IsPackable>false</IsPackable>
     </PropertyGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\Aaa.ReadTask\Aaa.ReadTask.csproj"/>
-        <ProjectReference Include="..\Aaa.WriteTask\Aaa.WriteTask.csproj"/>
+        <PackageReference Include="Aaa.ReadTask" Version="1.0.0"/>
+        <PackageReference Include="Aaa.WriteTask" Version="1.0.0"/>
     </ItemGroup>
-
-<!--    This also works-->
-<!--    <ItemGroup>-->
-<!--        <PackageReference Include="Aaa.ReadTask" Version="1.0.0"/>-->
-<!--        <PackageReference Include="Aaa.WriteTask" Version="1.0.0"/>-->
-<!--    </ItemGroup>-->
     
 </Project>

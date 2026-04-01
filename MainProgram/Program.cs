@@ -3,7 +3,7 @@ using Aaa.WriteTask;
 
 Console.WriteLine("Starting isolated task execution...");
 
-WriteTask.ExecuteLib();
-ReadTask.ExecuteLib();
+WriteTask.Run();
+ReadTask.Run();
 
 

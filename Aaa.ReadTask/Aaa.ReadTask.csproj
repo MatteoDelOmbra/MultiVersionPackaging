@@ -8,7 +8,29 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="AutoMapper" Version="16.0.0"/>
+        <ProjectReference Include="..\CommonLib\CommonLib.csproj" PrivateAssets="All"/>
     </ItemGroup>
 
+    <ItemGroup>
+        <PackageReference Include="ILRepack.Lib.MSBuild.Task" Version="2.0.44.2">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <Target Name="RepackNuget" AfterTargets="Build">
+        <ItemGroup>
+            <InputAssemblies Include="$(OutputPath)$(AssemblyName).dll"/>
+        </ItemGroup>
+
+        <ILRepack
+                Parallel="true"
+                Internalize="true"
+                InputAssemblies="@(InputAssemblies)"
+                TargetKind="Dll"
+                OutputFile="$(OutputPath)$(AssemblyName).dll"
+                LibraryPath="$(OutputPath)"
+                Union="true"
+                AllowDuplicateResources="true"/>
+    </Target>
 </Project>

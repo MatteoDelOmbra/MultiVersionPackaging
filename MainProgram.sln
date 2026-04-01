@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aaa.WriteTask", "Aaa.WriteT
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aaa.ReadTask", "Aaa.ReadTask\Aaa.ReadTask.csproj", "{DC22BF66-7037-445D-B0F7-837794170294}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommonLib", "CommonLib\CommonLib.csproj", "{61F91B3A-437A-42C1-B58F-A37EEE8C121F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{DC22BF66-7037-445D-B0F7-837794170294}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DC22BF66-7037-445D-B0F7-837794170294}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DC22BF66-7037-445D-B0F7-837794170294}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61F91B3A-437A-42C1-B58F-A37EEE8C121F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61F91B3A-437A-42C1-B58F-A37EEE8C121F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61F91B3A-437A-42C1-B58F-A37EEE8C121F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61F91B3A-437A-42C1-B58F-A37EEE8C121F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
